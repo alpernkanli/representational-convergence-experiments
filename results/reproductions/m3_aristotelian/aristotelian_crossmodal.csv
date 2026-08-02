@@ -1,0 +1,4 @@
+metric,family,n_points,raw,null_threshold_95,gated,p_value,permutations,implementation
+linear_cka,global,512,0.44670945405960083,0.1021084189414978,0.38378915190696716,0.009900989942252636,100,vendored calibrated_similarity Algorithm 1
+rsa_spearman,global,512,0.32920706272125244,0.01939077489078045,0.3159426748752594,0.009900989942252636,100,vendored calibrated_similarity Algorithm 1
+mutual_knn,local,512,0.21992187201976776,0.02402343787252903,0.20072041451931,0.009900989942252636,100,vendored calibrated_similarity Algorithm 1

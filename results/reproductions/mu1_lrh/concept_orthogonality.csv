@@ -1,0 +1,4 @@
+inner_product,mean_abs_offdiag,max_abs_offdiag,n_concepts
+euclidean,0.1275,0.7592,26
+causal,0.0802,0.7023,26
+random_control,0.0158,0.0552,26

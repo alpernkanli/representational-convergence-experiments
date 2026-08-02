@@ -1,0 +1,29 @@
+# Scratch outputs, caches, and anything machine-local.
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+.streamlit/
+.claude/
+outputs/
+
+# This lab hosts no upstream material. Papers and source trees are fetched:
+#   python3 scripts/fetch_papers.py all
+#   python3 scripts/fetch_papers.py --source
+papers/
+
+# Workspace material that stays in the private lab repo. Present on disk so
+# work can continue here; deliberately never committed.
+Alper.md
+AGENTS.md
+CURRENT_STATE.md
+tasks.md
+docs/alper-required-tasks.md
+docs/what-we-have-done.md
+notes/
+blog/

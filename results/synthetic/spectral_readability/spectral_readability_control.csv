@@ -1,0 +1,3 @@
+condition,local_period_power,heldout_mod_probe_accuracy,chance
+stable_basis,0.9974604871736945,1.0,0.1
+rotating_basis,0.9975330309545021,0.04,0.1

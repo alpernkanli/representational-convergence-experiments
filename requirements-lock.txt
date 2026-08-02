@@ -1,0 +1,19 @@
+# Direct-dependency snapshot used for the 2026-07-25 public v1 verification.
+# Transitive packages remain platform-resolved; artifact sidecars record the
+# concrete runtime used for each new extraction.
+numpy==2.4.4
+matplotlib==3.10.9
+pytest==9.0.3
+jupyterlab==4.5.7
+streamlit==1.57.0
+torch==2.12.0
+torchvision==0.27.0
+transformers==5.9.0
+sentencepiece==0.2.1
+tiktoken==0.13.0
+timm==1.0.27
+pillow==12.2.0
+tqdm==4.67.3
+nltk==3.10.0
+certifi==2026.4.22
+huggingface-hub==1.16.1

@@ -1,0 +1,2 @@
+image,text,mode,n_points,image_dim,text_dim,k,paired_cosine_same_dim,linear_cka,distance_corr,mutual_knn,self_retrieval,rank_agreement,cov_eig_corr,spectral_overlap_top8,laplacian_align
+<dry-run image>,<dry-run text>,matrix,256,384,512,10,nan,0.9409378073146547,0.9335143669545675,0.6894531249999999,0.6894531249999999,0.6477927265276734,0.9983555848609768,0.6169614173443,0.9828448285325916

@@ -1,0 +1,50 @@
+king
+queen
+prince
+princess
+man
+woman
+father
+mother
+brother
+sister
+doctor
+nurse
+teacher
+student
+city
+village
+country
+capital
+river
+mountain
+music
+melody
+rhythm
+harmony
+guitar
+piano
+violin
+drum
+cat
+dog
+bird
+fish
+red
+blue
+green
+yellow
+circle
+square
+triangle
+line
+Fourier transform
+wavelet transform
+coordinate system
+basis change
+nearest neighbor
+semantic similarity
+representation geometry
+local neighborhood
+global structure
+causal intervention

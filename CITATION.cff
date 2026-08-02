@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this companion lab, please cite the repository and the original papers listed in papers/README.md."
+title: "Representation Convergence Lab"
+type: software
+authors:
+  - family-names: Nebikanli
+    given-names: Alper
+version: 0.1.0
+date-released: 2026-07-25
+url: "https://github.com/alpernkanli/representation-convergence-experiments"
+license: MIT

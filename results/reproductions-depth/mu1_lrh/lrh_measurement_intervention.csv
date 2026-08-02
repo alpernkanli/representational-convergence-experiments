@@ -1,0 +1,19 @@
+test,pair,layer,alpha,n,value,control,effect
+measurement,en-fr,final,,48,1.0,0.5,4.52506685256958
+measurement,es-de,final,,48,1.0,0.5,2.5089151859283447
+measurement,fr-de,final,,48,1.0,0.5,3.8109750747680664
+measurement,fr-es,final,,48,1.0,0.5,4.319606304168701
+intervention_readout,male-female: king->queen,final,0.0,15,-5.435973167419434,-5.435973167419434,0.0
+intervention_readout,male-female: king->queen,final,0.25,15,-4.906027793884277,-5.381575107574463,0.4755469560623169
+intervention_readout,male-female: king->queen,final,0.5,15,-4.376088619232178,-5.327162265777588,0.9510729908943176
+intervention_readout,male-female: king->queen,final,1.0,15,-3.316206216812134,-5.218365669250488,1.902159333229065
+intervention_readout,male-female: king->queen,final,2.0,15,-1.196443796157837,-5.000754356384277,3.8043105602264404
+intervention_readout,male-female: king->queen,final,4.0,15,3.043091297149658,-4.565550804138184,7.608642578125
+intervention_readout,male-female: king->queen,final,8.0,15,11.522153854370117,-3.6951239109039307,15.217278480529785
+intervention_causal,male-female: king->queen,14,0.0,15,-5.435973167419434,-5.435973167419434,0.0
+intervention_causal,male-female: king->queen,14,0.25,15,-5.415937423706055,-5.436590671539307,0.02065359801054001
+intervention_causal,male-female: king->queen,14,0.5,15,-5.395525932312012,-5.43720006942749,0.041673850268125534
+intervention_causal,male-female: king->queen,14,1.0,15,-5.3534464836120605,-5.438369274139404,0.08492253720760345
+intervention_causal,male-female: king->queen,14,2.0,15,-5.263900279998779,-5.440568923950195,0.1766686737537384
+intervention_causal,male-female: king->queen,14,4.0,15,-5.05907678604126,-5.444661617279053,0.38558444380760193
+intervention_causal,male-female: king->queen,14,8.0,15,-4.499447822570801,-5.452674388885498,0.9532263875007629

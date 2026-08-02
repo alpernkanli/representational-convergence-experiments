@@ -1,0 +1,4 @@
+-e .
+numpy==2.4.4
+matplotlib==3.10.9
+pytest==9.0.3

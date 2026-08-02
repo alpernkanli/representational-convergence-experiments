@@ -1,0 +1,560 @@
+{
+  "entries": [
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/metric_survival_synthetic.py --output-dir results/synthetic/metric_survival",
+      "id": "synthetic-metric-ontology",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/metric_survival/metric_survival.csv",
+          "sha256": "c4983156ee1ba3125d60e71188e3fd8dc28fad4f7ba611da383e266cb0efc4f2"
+        },
+        {
+          "path": "results/synthetic/metric_survival/metric_survival.png",
+          "sha256": "4d44f841e8813b0f82c918f9802294082cda54882ea4a9c60db7e8f401057fc7"
+        }
+      ],
+      "source": "experiments/metric_survival_synthetic.py",
+      "source_sha256": "37cfdb492ccb36f1d84fc527d3c43c841f4faaca5cc3da0036333a37fcb1151a"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/basis_change_invariance.py --output-dir results/synthetic/basis_change",
+      "id": "synthetic-basis-change",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/basis_change/basis_change_invariance.csv",
+          "sha256": "49375b3440f7c091cee49ba8d80ad8e29e5d55f2ee5c4ba86d90ae9787e8af39"
+        },
+        {
+          "path": "results/synthetic/basis_change/basis_change_invariance.png",
+          "sha256": "b51d04d566e3284a5c864b84bf53a07965c5f04b47a1d99ba07aed41374d45c0"
+        }
+      ],
+      "source": "experiments/basis_change_invariance.py",
+      "source_sha256": "801f72d9fdfc097d0d8171f12acae2c7c41c4294f8036274d949b8185d3d9b0e"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/gallery_size_mirage.py --output-dir results/synthetic/gallery_mirage",
+      "id": "synthetic-gallery-mirage",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/gallery_mirage/gallery_size_mirage.csv",
+          "sha256": "67f1b1a1f684f86a0e299c505e108f5e3506604be51c9c2db268a369bd14ff58"
+        },
+        {
+          "path": "results/synthetic/gallery_mirage/gallery_size_mirage.png",
+          "sha256": "35c6f9bf6a3791f07fa43a661a3cc1e4ea184a188f90b49624a860eb64e8c989"
+        }
+      ],
+      "source": "experiments/gallery_size_mirage.py",
+      "source_sha256": "0bcab9548af6186b02856dd56a15a5fb6fad187f3e169bc801c2cdd431efbba0"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/local_vs_global.py --output-dir results/synthetic/local_vs_global",
+      "id": "synthetic-local-global",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/local_vs_global/local_vs_global.csv",
+          "sha256": "7e39d9392acbe09249325f9c199b08685f962f4f55ab80d010c97a347cd09227"
+        },
+        {
+          "path": "results/synthetic/local_vs_global/local_vs_global.png",
+          "sha256": "0ba80247e5b8e6f89dee5e2c558333aef2978d4a2be23cf77815486b50595ade"
+        }
+      ],
+      "source": "experiments/local_vs_global.py",
+      "source_sha256": "3f40c32f1e978d0f84f8621efda120ae5aea3c596f8c137e1cdd16c941052f08"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/functional_vs_geometric.py --output-dir results/synthetic/decodability_vs_geometry",
+      "id": "synthetic-decodability-geometry",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/decodability_vs_geometry/functional_vs_geometric.csv",
+          "sha256": "09c6313b0e6e79c0aa5e96bf434756987e4f38a802029e64f11794cf8be9e91f"
+        }
+      ],
+      "source": "experiments/functional_vs_geometric.py",
+      "source_sha256": "f6be155ac2ea1c0b7a19df111a7bd276bfe2db1c16338c8c479e984fe34b9593"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/spectral_readability_control.py --output-dir results/synthetic/spectral_readability",
+      "id": "synthetic-present-readable",
+      "post": "part-2",
+      "results": [
+        {
+          "path": "results/synthetic/spectral_readability/spectral_readability_control.csv",
+          "sha256": "c8bd80f61bfa801e3cbf3e86e338ab3bc92e17e2bfbad2575e20e7497d663d44"
+        },
+        {
+          "path": "results/synthetic/spectral_readability/spectral_readability_control.png",
+          "sha256": "aaadb60f0bd8f662c60d6721a3cdfc551635a05f087ca2e68b9cad6798550fe7"
+        }
+      ],
+      "source": "experiments/spectral_readability_control.py",
+      "source_sha256": "ec37ab1cdb3acd2233c8a501aef485c68016550439147bcf107c26332bff9b3f"
+    },
+    {
+      "asset_type": "synthetic-control",
+      "command": "python3 experiments/spectral_vs_geometric.py --output-dir results/synthetic/spectral_vs_geometric",
+      "id": "synthetic-spectral-geometric",
+      "post": "part-1-and-2",
+      "results": [
+        {
+          "path": "results/synthetic/spectral_vs_geometric/spectral_vs_geometric.csv",
+          "sha256": "b25ede254cdfe0debbf74a18f5a0fe56265acb27f7c7f2eb75def7954aca8346"
+        },
+        {
+          "path": "results/synthetic/spectral_vs_geometric/spectral_vs_geometric.png",
+          "sha256": "33812c68ebb26ba719eeb0e14fcd4bec71a05a0c314c34d8c25a0084f424d515"
+        }
+      ],
+      "source": "experiments/spectral_vs_geometric.py",
+      "source_sha256": "758d2f90ba0f864c6a9ab0c4541ad1c2cb41ea1499a665cd7c55c4ab927f7a27"
+    },
+    {
+      "asset_type": "pipeline-smoke-test",
+      "command": "python3 experiments/prh_lite_pipeline.py --dry-run --output results/synthetic/prh_lite/results.csv",
+      "id": "synthetic-prh-lite",
+      "post": "part-1",
+      "results": [
+        {
+          "path": "results/synthetic/prh_lite/results.csv",
+          "sha256": "3986c751ae2a4c0484b87a7295066394060b62b24d354e92b581e58d97f3b8a0"
+        }
+      ],
+      "source": "experiments/prh_lite_pipeline.py",
+      "source_sha256": "a4e9d36d1292646a9b661665f2b4fe8bad97cb48ed5a4ae5a8105af4a9d64def"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/prh_capability_curve.py --output-dir results/reproductions/m1_prh",
+      "id": "m1-prh",
+      "post": "part-1",
+      "provenance": "Legacy caches; model revisions were not recorded when extracted.",
+      "results": [
+        {
+          "path": "results/reproductions/m1_prh/prh_capability.csv",
+          "sha256": "294ca8272924f97191e9b70f222bab387b8945052e7ab14ca51d9456174bd83e"
+        },
+        {
+          "path": "results/reproductions/m1_prh/prh_capability.png",
+          "sha256": "bb3179a50be502256b0f4c3a2f8351f343da02c580d4688f38c67d9938f1f492"
+        }
+      ],
+      "source": "experiments/prh_capability_curve.py",
+      "source_sha256": "f21ee3f739ed8f2fd3e9d60820618f107dd14872aea8affaef6a38924ff7b4ef"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/cave_real_gallery.py --output-dir results/reproductions/m2_cave",
+      "id": "m2-cave",
+      "post": "part-1",
+      "provenance": "Flickr8k, DINOv2-small, contra-bottleneck T5; legacy caches lack revision sidecars.",
+      "results": [
+        {
+          "path": "results/reproductions/m2_cave/cave_real_gallery.csv",
+          "sha256": "93ac243470b338d11a5f479696d9157a6b086782f5f592c071a920a8a11071fa"
+        },
+        {
+          "path": "results/reproductions/m2_cave/cave_real_gallery.png",
+          "sha256": "c70fb9b8d80540efacd98034ab34ec90b1018977f224832392d12296820f32b4"
+        }
+      ],
+      "source": "experiments/cave_real_gallery.py",
+      "source_sha256": "3d2d1c1bf3169aa367bb03ce99aaf2081197b1a2c78e99f85cfacc3141289470"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/aristotelian_crossmodal.py --output-dir results/reproductions/m3_aristotelian",
+      "id": "m3-aristotelian",
+      "post": "part-1",
+      "provenance": "Uses the same independent Flickr8k caches as M2 and the authors' vendored Algorithm 1 calibration; the reported global/local split is not recovered.",
+      "results": [
+        {
+          "path": "results/reproductions/m3_aristotelian/aristotelian_crossmodal.csv",
+          "sha256": "3aeb20e8637cf728c249380d623622a3ec1183955b743c8a5c74d20aad6601aa"
+        },
+        {
+          "path": "results/reproductions/m3_aristotelian/aristotelian_crossmodal.png",
+          "sha256": "2b461e79a6745c28dca40f029f64d9a9a5ea7c0455e740b20c50e8859eafe09a"
+        }
+      ],
+      "source": "experiments/aristotelian_crossmodal.py",
+      "source_sha256": "a82c2688c596df63915ac19fab2537a10b9514c87ab9481bb484d519dffb13e4"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/lrh_concept_directions.py --output-dir results/reproductions/mu1_lrh",
+      "id": "mu1-lrh",
+      "post": "part-2",
+      "provenance": "Qwen/Qwen3.5-4B plus the paper's vendored word-pair files.",
+      "results": [
+        {
+          "path": "results/reproductions/mu1_lrh/concept_orthogonality.csv",
+          "sha256": "475cbcc4d0c9a43569041f99b721883bf9448a869ac395b67201b98d9ba33bb7"
+        },
+        {
+          "path": "results/reproductions/mu1_lrh/concept_orthogonality.png",
+          "sha256": "1ea998eff8dafad83931b621a77d12c9726bc6f2fd3919756a78433a1aadf304"
+        }
+      ],
+      "source": "experiments/lrh_concept_directions.py",
+      "source_sha256": "af2c5bf6a468c7fd5ced923c1eabe81358725cc947695934db109dc7274f414a"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/categorical_geometry.py --output-dir results/reproductions/mu2_categories",
+      "id": "mu2-categories",
+      "post": "part-2",
+      "provenance": "Qwen/Qwen3.5-4B and WordNet; leave-one-child-out parent and matched simplex controls.",
+      "results": [
+        {
+          "path": "results/reproductions/mu2_categories/categorical_geometry.csv",
+          "sha256": "2d61ef7b1ee1c18f3806ea83c29ac6cac5e4243d893b49cefbb3b152af537893"
+        },
+        {
+          "path": "results/reproductions/mu2_categories/categorical_geometry.png",
+          "sha256": "5b7898833402bdf6af45c22e3261776be6c91020aa539da7d4cba37c080dcc03"
+        }
+      ],
+      "source": "experiments/categorical_geometry.py",
+      "source_sha256": "80b491d17f6a88b323c2242d4a28f3c58580745c628eeac60727ce1b950207b4"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/multidimensional_calendar.py --output-dir results/reproductions/mu3_multidimensional",
+      "id": "mu3-circular-features",
+      "post": "part-2",
+      "provenance": "Qwen3.5-4B task-conditioned activations over the paper's full weekday/month prompt grids; duration-held-out, shuffled-label and rank-1 controls.",
+      "results": [
+        {
+          "path": "results/reproductions/mu3_multidimensional/multidimensional_calendar.csv",
+          "sha256": "2ac30afd91fefd0e11cdcafaf9898a7b47d7f833edf76b847a8302e6c7f446fd"
+        },
+        {
+          "path": "results/reproductions/mu3_multidimensional/multidimensional_calendar.png",
+          "sha256": "ab6ed0f640f9fa6026145270713ff553725eaa9d19fa82de2e8e71d87680070c"
+        }
+      ],
+      "source": "experiments/multidimensional_calendar.py",
+      "source_sha256": "24b60b4b0da91cad115461195a1ff7a7b6457719aa8af58a5190a1f6e5e09ee2"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/helix_fit.py --output-dir results/reproductions/mu4_helix",
+      "id": "mu4-helix",
+      "post": "part-2",
+      "provenance": "Legacy Qwen3.5-4B/9B caches over integer tokens 0-100.",
+      "results": [
+        {
+          "path": "results/reproductions/mu4_helix/helix_fit.csv",
+          "sha256": "e21d6e4e45ec9be9e8b2b473ab98031af1efc5c1c3f9ef78c55104931a72bada"
+        },
+        {
+          "path": "results/reproductions/mu4_helix/helix_fit.png",
+          "sha256": "c0640e568757ea40980eb1a8896935d1bc5fe61646abe3bf988126b50bc6e5b2"
+        }
+      ],
+      "source": "experiments/helix_fit.py",
+      "source_sha256": "b3b132d2707669b90b41a8ad262da1167abe8a77b0947a1895ca22e9793dac31"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/arithmetic_disguise.py --output-dir results/reproductions/mu5_arithmetic",
+      "id": "mu5-arithmetic",
+      "post": "part-2",
+      "provenance": "Qwen3.5-4B; matched integer-only control extracted from data/prompts/integer_mention_control.txt.",
+      "results": [
+        {
+          "path": "results/reproductions/mu5_arithmetic/arithmetic_disguise.csv",
+          "sha256": "f014559393176f2f7fa3b5104003d3ecbf715170030c54b5e3d7f736f9323afc"
+        },
+        {
+          "path": "results/reproductions/mu5_arithmetic/arithmetic_disguise.png",
+          "sha256": "14d2166eabb2022dd23379d7976db4f2395086532b324359b29cc9ce6b2e5952"
+        }
+      ],
+      "source": "experiments/arithmetic_disguise.py",
+      "source_sha256": "deb89af85c10c23af97ac798185447293b0439299adea7d49af5ce0a903f74b1"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/othello_world_model.py --output-dir results/reproductions/mu6_othello",
+      "id": "mu6-othello",
+      "post": "part-2",
+      "provenance": "Authors' Othello-GPT checkpoint; locally generated legal games; game-held-out probe split.",
+      "results": [
+        {
+          "path": "results/reproductions/mu6_othello/othello_world_model.csv",
+          "sha256": "8011749ecc9ffbefcd228563597c9484ad644a2e5cbb07b5db639aeccf82b385"
+        },
+        {
+          "path": "results/reproductions/mu6_othello/othello_world_model.png",
+          "sha256": "d59f7c62dba999b802179ea35c847799e04fec897bb51e25da97c7523f63f9b3"
+        }
+      ],
+      "source": "experiments/othello_world_model.py",
+      "source_sha256": "7349575e852ee22d7da15dffce38d609b9d3d6a99ecfe728c447d089260b65d1"
+    },
+    {
+      "asset_type": "reduced-reproduction",
+      "command": "python3 experiments/convergent_evolution_cross_family.py --output-dir results/reproductions/mu7_convergent",
+      "id": "mu7-convergent-evolution",
+      "post": "part-2",
+      "provenance": "GPT-2 and Qwen3.5-4B layer caches over the identical integer prompt sequence; period-2/5/10 permutation nulls and held-out probes.",
+      "results": [
+        {
+          "path": "results/reproductions/mu7_convergent/convergent_evolution.csv",
+          "sha256": "eb81d436cc2802252a6dab445bddc2c3efc7c002a89de12badfe2a9a5abb584c"
+        },
+        {
+          "path": "results/reproductions/mu7_convergent/convergent_evolution.png",
+          "sha256": "d80a23d9732439e52dc1d71f4acb97361de1dda59594aea43a8f76d9550273cd"
+        }
+      ],
+      "source": "experiments/convergent_evolution_cross_family.py",
+      "source_sha256": "08f2581e60e4ea78a52124f42985efb77895ccab65a57fdd4c68bdc30b4c96ec"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/prh_benchmark_curve.py --max-bytes 6000 --output-dir results/reproductions-depth/m1_prh",
+      "id": "depth-m1-measured-capability",
+      "post": "part-1",
+      "provenance": "GPT-2, Pythia-410M, SmolLM2-360M and Qwen2.5-1.5B; measured 1-bits/byte on a fixed 6KB vendored prose corpus.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/m1_prh/prh_benchmark_curve.csv",
+          "sha256": "af711f458b850104e163124134a37153310cc034378e2bb11369c1ce8eac1b3f"
+        },
+        {
+          "path": "results/reproductions-depth/m1_prh/prh_benchmark_curve.png",
+          "sha256": "f94a9282a262ba006040ed5ba9a7390538b2cc85398c2126cf6c7d5de2cb0e41"
+        }
+      ],
+      "source": "experiments/prh_benchmark_curve.py",
+      "source_sha256": "08fe564d99ef462638fb0fa6798694b91a1d55070c9d819c850a8c6bc01b6b41"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/cave_depth_controls.py --output-dir results/reproductions-depth/m2_m3_cave",
+      "id": "depth-m2-independent-controls",
+      "post": "part-1",
+      "provenance": "Flickr8k; DINOv2-small/base and contra-bottleneck T5-small/base; 1,500-image ceiling.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/m2_m3_cave/cave_depth_controls.csv",
+          "sha256": "9e255d40937d38439f77fe6536211fe218f6d5050dc6577b1196e76dd9507ff0"
+        },
+        {
+          "path": "results/reproductions-depth/m2_m3_cave/cave_depth_controls.png",
+          "sha256": "df7c4997b4fc01cab6a359bc4860d425a4d58edf0863f9e25726830ff635d2c8"
+        }
+      ],
+      "source": "experiments/cave_depth_controls.py",
+      "source_sha256": "a5240de4b5f43221a6aa5f5b2ca9b4870442c1c4215677061be992f0a6fbdfc3"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/cave_depth_controls.py --output-dir results/reproductions-depth/m2_m3_cave",
+      "id": "depth-m3-calibrated-grid",
+      "post": "part-1",
+      "provenance": "2x2 independent vision/language encoder grid; 256 items and 200 row permutations.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/m2_m3_cave/aristotelian_depth_sweep.csv",
+          "sha256": "79ef2db3cce1cc33ba9ccdad1406bdfba1575529338806070fc01815d35a4f4f"
+        },
+        {
+          "path": "results/reproductions-depth/m2_m3_cave/aristotelian_depth_sweep.png",
+          "sha256": "d44c34576d7482ef3aa58578805aabd52f82a69212be5b89aab9aab6446768b3"
+        }
+      ],
+      "source": "experiments/cave_depth_controls.py",
+      "source_sha256": "a5240de4b5f43221a6aa5f5b2ca9b4870442c1c4215677061be992f0a6fbdfc3"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/lrh_measurement_intervention.py --context-pairs 16 --contexts-per-word 1 --batch-size 16 --output-dir results/reproductions-depth/mu1_lrh",
+      "id": "depth-mu1-measurement-steering",
+      "post": "part-2",
+      "provenance": "Qwen2.5-1.5B plus the authors' paired multilingual contexts and word-pair files.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu1_lrh/lrh_measurement_intervention.csv",
+          "sha256": "bab283ea9ae6aab31db58d8cd2368f1a7842fd1004e0a71b59c1cd916f3956be"
+        },
+        {
+          "path": "results/reproductions-depth/mu1_lrh/lrh_measurement_intervention.png",
+          "sha256": "7c8bd6dfc16ef4ae6a7d2e0f6dadc176aaa048ef891b675c10fca73de4264cf0"
+        }
+      ],
+      "source": "experiments/lrh_measurement_intervention.py",
+      "source_sha256": "4f163e7eda0f7503158e623f6ad374ba9d7725d669c77a15fb72b17c9c8f89eb"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/categorical_contextual_depth.py --max-parents 6 --max-members 4 --batch-size 16 --output-dir results/reproductions-depth/mu2_categories",
+      "id": "depth-mu2-contextual-polytopes",
+      "post": "part-2",
+      "provenance": "Contextual GPT-2 and Qwen2.5 states over a fixed WordNet hierarchy subset.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu2_categories/categorical_contextual_depth.csv",
+          "sha256": "947032fc8c1eeb7c592b424442fb4d4262299d7f5dd735a556aa796167cccd25"
+        },
+        {
+          "path": "results/reproductions-depth/mu2_categories/categorical_contextual_depth.png",
+          "sha256": "174b20b088b1691c239ee2d0992c3e6651c63e292e4a1f17cb9eb4bc5139e4da"
+        }
+      ],
+      "source": "experiments/categorical_contextual_depth.py",
+      "source_sha256": "bf3556fd72ca051d5cb57c9a08990875575915d3f74d3792ddc73de88fa71b1b"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/sae_calendar_depth.py --output-dir results/reproductions-depth/mu3_multidimensional",
+      "id": "depth-mu3-sae-patching",
+      "post": "part-2",
+      "provenance": "Authors' public GPT-2 layer-7 SAE and exact released 1,000-cluster file; fresh contexts and causal patch sweep.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu3_multidimensional/sae_calendar_depth.csv",
+          "sha256": "0c1aecd38da91c91396fe611035c909aa4d607c578aadf52f132cd0dcb534360"
+        },
+        {
+          "path": "results/reproductions-depth/mu3_multidimensional/sae_calendar_depth.png",
+          "sha256": "b2330e88225dc7f17be8b225689860e5aedfca3035438d4ab22c35be06d9814c"
+        }
+      ],
+      "source": "experiments/sae_calendar_depth.py",
+      "source_sha256": "0e77de6348d9b150fa1b433e4286c7543b353ea3c80bfaa4a7e449547d251ea2"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/clock_arithmetic_patching.py --examples 12 --output-dir results/reproductions-depth/mu4_mu5_patching",
+      "id": "depth-mu4-clock-patching",
+      "post": "part-2",
+      "provenance": "Qwen2.5-1.5B Fourier/helix operand edits and same-norm random controls.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu4_mu5_patching/clock_arithmetic_patching.csv",
+          "sha256": "abfbbcb16e21b48796774cadf20bcfc3818e710a66c9e7441d5e0c23410e2232"
+        },
+        {
+          "path": "results/reproductions-depth/mu4_mu5_patching/clock_arithmetic_patching.png",
+          "sha256": "b2f26e6730c7e85fa83d781aa43f6b677e8f3a99cbba583a5f35a25828f62857"
+        }
+      ],
+      "source": "experiments/clock_arithmetic_patching.py",
+      "source_sha256": "a1f5e5f6a68ae7bd8984f61af19ba019b29346c2cc053fff8bf8edb0b3fba3ae"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/clock_arithmetic_patching.py --examples 12 --output-dir results/reproductions-depth/mu4_mu5_patching",
+      "id": "depth-mu5-base10-patching",
+      "post": "part-2",
+      "provenance": "Qwen2.5 substitute only; exact gated Llama-3.1-8B remains unavailable without user HF authentication.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu4_mu5_patching/clock_arithmetic_patching.csv",
+          "sha256": "abfbbcb16e21b48796774cadf20bcfc3818e710a66c9e7441d5e0c23410e2232"
+        },
+        {
+          "path": "results/reproductions-depth/mu4_mu5_patching/clock_arithmetic_patching.png",
+          "sha256": "b2f26e6730c7e85fa83d781aa43f6b677e8f3a99cbba583a5f35a25828f62857"
+        }
+      ],
+      "source": "experiments/clock_arithmetic_patching.py",
+      "source_sha256": "a1f5e5f6a68ae7bd8984f61af19ba019b29346c2cc053fff8bf8edb0b3fba3ae"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/othello_world_model.py --iterative-layers 4 5 6 --output-dir results/reproductions-depth/mu6_othello",
+      "id": "depth-mu6-sequential-othello",
+      "post": "part-2",
+      "provenance": "Authors' Othello-GPT checkpoint; live sequential edits at layers 4, 5 and 6.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu6_othello/othello_world_model.csv",
+          "sha256": "65c478756c5282840c1164a00f3294ada55707514c9a89b6a609be294998042b"
+        },
+        {
+          "path": "results/reproductions-depth/mu6_othello/othello_world_model.png",
+          "sha256": "0d38e30ab0ef3ec088047766d37b96f13d79b0c5ca5e94e3a1ad67ce774949bb"
+        }
+      ],
+      "source": "experiments/othello_world_model.py",
+      "source_sha256": "7349575e852ee22d7da15dffce38d609b9d3d6a99ecfe728c447d089260b65d1"
+    },
+    {
+      "asset_type": "depth-reproduction",
+      "command": "python3 experiments/convergent_evolution_cross_family.py --no-extract-missing --output-dir results/reproductions-depth/mu7_convergent",
+      "id": "depth-mu7-architecture-sweep",
+      "post": "part-2",
+      "provenance": "Six checkpoints spanning GPT-2, GPT-NeoX/Pythia, SmolLM2, Qwen2.5 and Qwen3.5.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/mu7_convergent/convergent_evolution.csv",
+          "sha256": "2046555ba39d7698e28d4bef25d0dd1749c385dde50924813c6d9dc64b20bcab"
+        },
+        {
+          "path": "results/reproductions-depth/mu7_convergent/convergent_evolution.png",
+          "sha256": "45602e0cda39dfcfe9f55be873e0cc799eb8c23964e8c4849ea42c69f3167f12"
+        }
+      ],
+      "source": "experiments/convergent_evolution_cross_family.py",
+      "source_sha256": "08f2581e60e4ea78a52124f42985efb77895ccab65a57fdd4c68bdc30b4c96ec"
+    },
+    {
+      "asset_type": "evidence-ledger",
+      "command": "python3 scripts/depth_reproduction_suite.py",
+      "id": "depth-reproduction-summary",
+      "post": "part-1-and-2",
+      "provenance": "Generated from the ten depth result rows; records residual scale/model-access boundaries.",
+      "results": [
+        {
+          "path": "results/reproductions-depth/summary.csv",
+          "sha256": "bbf7c177d84bc9829d41177a266011af872174ad7aa873cd7d42d160368a0d16"
+        },
+        {
+          "path": "results/reproductions-depth/README.md",
+          "sha256": "cedfb8c995be95ac45486ca75464568d2cb0c2c519f78658592a71689867b99f"
+        }
+      ],
+      "source": "scripts/depth_reproduction_suite.py",
+      "source_sha256": "b0470618782c630338adc1b027cd6b953fade67b4f1c6a9a3f970e4b8555d06a"
+    },
+    {
+      "asset_type": "evidence-ledger",
+      "command": "python3 scripts/reproduction_suite.py",
+      "id": "reproduction-summary",
+      "post": "part-1-and-2",
+      "provenance": "Generated from the ten canonical result CSVs; separates artifact class from empirical outcome.",
+      "results": [
+        {
+          "path": "results/reproductions/summary.csv",
+          "sha256": "5ef0b6c661ab23ac264a062eb8369558a35a80111bb72610d0e266eda1a44aea"
+        },
+        {
+          "path": "results/reproductions/README.md",
+          "sha256": "096358d771840d8058ebc52312aa53ea7d4b469e291a33539fa2418e66fd9f9b"
+        }
+      ],
+      "source": "scripts/reproduction_suite.py",
+      "source_sha256": "5caad943042c4c1e7dda891f2c01f4fb3d24a50eef4d38824c1e48b8f5b6bdfc"
+    }
+  ],
+  "schema_version": 1,
+  "source_revision": "e8725b196c1c256fe6ba0e7234afdb47c2763ba6-dirty"
+}
